@@ -62,4 +62,24 @@ Expected future response:
 
 
 EOF
+This documents the repository structure for humans. Professional DevSecOps work is not just automation. It also requires clarity so future teammates understand where code, infrastructure, policy, and evidence belong.
+
+
+
+---
+
+
+
+## 11. Audit the Folder Structure
+
+
+
+If your system has `tree`, run this command.
+
+
+
+```bash
+
+tree -a -L 3
+
 
