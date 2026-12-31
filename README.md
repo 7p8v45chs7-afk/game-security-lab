@@ -83,3 +83,5 @@ If your system has `tree`, run this command.
 tree -a -L 3
 
 
+
+Lab 5 milestone: remote GitHub repository connected and initial CI run verified.
